@@ -13,3 +13,16 @@ sysnetw:/var/www/selectra/includes/bbdd# echo "CREATE DATABASE selectrafacturaci
 Enter password: 
 sysnetw:/var/www/selectra/includes/bbdd# mysql -u root -p selectraconfx < selectraconfx.sql 
 ```
+
+sysnetw:/var/www/selectra/includes/bbdd# mysql -u root -p selectraconfx < selectraconfx.sql 
+Enter password: 
+sysnetw:/var/www/selectra/includes/bbdd# mysql -u root -p selectrax < selectrax.sql 
+Enter password: 
+sysnetw:/var/www/selectra/includes/bbdd# mysql -u root -p selectra_haciendax < selectra_haciendax.sql 
+Enter password: 
+sysnetw:/var/www/selectra/includes/bbdd# 
+sysnetw:/var/www/selectra/includes/bbdd# sysnetw:/var/www/selectra/includes/bbdd# 
+sysnetw:/var/www/selectra/includes/bbdd# echo "CREATE DATABASE selectraformulacionx DEFAULT COLLATE utf8_spanish_ci;" | mysql -u root -p mysql
+Enter password: 
+sysnetw:/var/www/selectra/includes/bbdd# mysql -u root -p selectraformulacionx < selectraformulacionx.sql Enter password: 
+sysnetw:/var/www/selectra/includes/bbdd#
